@@ -1,0 +1,13 @@
+id_mitra,nama_instansi,paket,nominal,status_bayar
+MTR-001,Bank Nusantara,Platinum,75000000,Lunas
+MTR-002,Telkomsel Regional,Platinum,60000000,Cicilan
+MTR-003,Kopi Senja Indonesia,Gold,35000000,Lunas
+MTR-004,Tokopedia Campus,Gold,30000000,Belum Lunas
+MTR-005,Indofood Sukses,Gold,28000000,Lunas
+MTR-006,Gramedia Digital,Silver,15000000,Lunas
+MTR-007,Pocari Sweat Event,Silver,12500000,Cicilan
+MTR-008,Warung Mahasiswa,Bronze,5000000,Lunas
+MTR-009,Studio Kreatif Nusa,Bronze,5000000,Belum Lunas
+MTR-010,Bukalapak UMKM,Silver,10000000,Lunas
+MTR-011,Pertamina Muda,Platinum,50000000,Belum Lunas
+MTR-012,Jasa Raharja Peduli,Gold,25000000,Cicilan
